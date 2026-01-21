@@ -1,7 +1,7 @@
 import { Stethoscope, Activity, Bone, Skull, ShieldPlus, Moon, Smile, FilePlus, Clock, HeartPulse, ShieldCheck, FileText } from "lucide-react";
 
 export const siteConfig = {
-    name: "Dr. Todd Puckett, DMD",
+    name: "Dr. Todd Puckett",
     brandName: "Puckett Oral Surgery",
     phone: "904-743-5604",
     email: "hello@puckettoms.com",
